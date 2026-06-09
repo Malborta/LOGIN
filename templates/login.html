@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+
+<div class="col-md-4">
+
+<h2>Login</h2>
+
+<form method="POST">
+
+<input
+class="form-control mb-3"
+name="username"
+placeholder="Usuario">
+
+<input
+type="password"
+class="form-control mb-3"
+name="password"
+placeholder="Contraseña">
+
+<button class="btn btn-primary w-100">
+Ingresar
+</button>
+
+</form>
+
+<br>
+
+<a href="/register">
+Crear cuenta
+</a>
+
+</div>
+
+</div>
+
+{% endblock %}

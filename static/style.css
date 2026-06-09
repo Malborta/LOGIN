@@ -1,0 +1,93 @@
+/* Fondo general */
+body {
+    background: linear-gradient(135deg, #0d47a1, #1976d2, #64b5f6);
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Barra de navegación */
+.navbar {
+    background: linear-gradient(to right, #0d47a1, #1565c0) !important;
+}
+
+/* Tarjetas */
+.card,
+.col-md-4 {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Títulos */
+h2,
+h3 {
+    color: #0d47a1;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Inputs */
+.form-control {
+    border: 2px solid #64b5f6;
+    border-radius: 10px;
+}
+
+.form-control:focus {
+    border-color: #fbc02d;
+    box-shadow: 0 0 8px rgba(251, 192, 45, 0.5);
+}
+
+/* Botón Login */
+.btn-primary {
+    background-color: #1565c0;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0d47a1;
+}
+
+/* Botón Registro */
+.btn-success {
+    background-color: #fbc02d;
+    color: #000;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #f9a825;
+    color: #000;
+}
+
+/* Botón Logout */
+.btn-danger {
+    background-color: #ffca28;
+    color: #000;
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #fbc02d;
+    color: #000;
+}
+
+/* Alertas */
+.alert-info {
+    background-color: #fff8e1;
+    border-color: #fbc02d;
+    color: #0d47a1;
+}
+
+/* Links */
+a {
+    color: #1565c0;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #f9a825;
+}
+
+
